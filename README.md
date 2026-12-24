@@ -58,7 +58,7 @@ Scores outdoor court conditions from 1 to 10 using live temperature, wind, rain 
 `Python` `Flask` `Docker` `AWS ECS Fargate` `GitHub Actions` `pytest`
 
 ### 🏦 [SBA Loan Default Prediction](https://github.com/Man0may/sba-loan-default-prediction)
-Compares six models on 20,000 small business loans. The best ones scored a 0.96 AUC, but most of that came from a data leak in one variable. Without it, the best score is 0.70. Built with Adithya Menon.
+Compares six models on 20,000 small business loans. The best ones scored a 0.96 AUC, but most of that came from a data leak in one variable. Without it, the best score is 0.70.
 
 `R` `glmnet` `randomForest` `gbm`
 
