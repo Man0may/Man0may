@@ -14,6 +14,7 @@ I study **Computer Science (Machine Learning) and Economics at the University of
 ### 💻 Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=sqlite&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
@@ -42,6 +43,7 @@ I study **Computer Science (Machine Learning) and Economics at the University of
 ![Flask](https://img.shields.io/badge/Flask-3BABC3?style=for-the-badge&logo=flask&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 ![JUnit 5](https://img.shields.io/badge/JUnit_5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 
 ### 🏅 AWS Certifications
 ![Solutions Architect – Associate](https://img.shields.io/badge/Solutions_Architect_%E2%80%93_Associate-FF9900?style=for-the-badge)
@@ -58,7 +60,7 @@ Scores outdoor court conditions from 1 to 10 using live temperature, wind, rain 
 `Python` `Flask` `Docker` `AWS ECS Fargate` `GitHub Actions` `pytest`
 
 ### 🏦 [SBA Loan Default Prediction](https://github.com/Man0may/sba-loan-default-prediction)
-Compares six models on 20,000 small business loans. The best ones scored a 0.96 AUC, but most of that came from a data leak in one variable. Without it, the best score is 0.70.
+Compares six models on 20,000 small business loans. The best ones scored a 0.96 AUC, but most of that came from a data leak in one variable. Without it, the best score is 0.70. A team class project.
 
 `R` `glmnet` `randomForest` `gbm`
 
@@ -73,11 +75,11 @@ Pulls recipe data from an API, cleans it with Spark on AWS Glue, and answers que
 `Python` `Lambda` `Glue` `Athena` `S3`
 
 ### 🔤 [Word Search Solver](https://github.com/Man0may/Word-Search-Solver)
-Finds words in a letter grid in all 8 directions, with unit tests for each direction and for edge cases.
+Finds words in a letter grid in all 8 directions, forward or backward, with JUnit tests for edge cases.
 
 `Java` `JUnit 5` `Maven`
 
 ### 📈 [S&P 500 Prediction](https://github.com/Man0may/Predictive-Analytics-of-SP-500-Stock-Performance)
-Tests whether past prices can predict daily stock moves, checked against five later years of data. A five-person team project.
+Tests whether past prices can predict daily stock moves. They mostly can't: both models scored close to 50%. A five-person team project.
 
 `Python` `Pandas` `scikit-learn`
